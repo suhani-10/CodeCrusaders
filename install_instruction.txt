@@ -1,0 +1,50 @@
+# BRIX: Bluerope Intelligence Exchange
+
+🧠 **Advanced AI Assistant with Local Intelligence**
+
+## Quick Start
+
+### 🖥️ Windows (Recommended)
+1. **Double-click `start.bat`**
+2. Wait for automatic setup (first time takes 5-10 minutes)
+3. BRIX opens automatically in your browser
+
+### 🐧 Linux/Mac
+1. **Open terminal** in BRIX_Installer folder
+2. **Run:** `bash start.sh`
+3. BRIX opens automatically in your browser
+
+### 📦 GUI Installer (.exe)
+1. **Run:** `python build_installer.py`
+2. **Execute:** `dist/BRIX_Installer.exe`
+3. **Follow** the installation wizard
+
+## Requirements
+- ✅ **Python 3.8+** (auto-checked)
+- ✅ **Internet** (for initial setup)
+- ✅ **Ollama** (auto-installed on Linux/Mac)
+- ✅ **4GB+ RAM** (recommended)
+
+## Features
+- 🤖 AI Chat with Memory
+- 📊 Spreadsheet Analysis
+- 📄 Document Summarization
+- 🌐 Web Search Integration
+- 🔧 Custom AI Agents
+- 📡 Google Sheets Monitoring
+- 📱 Telegram Integration
+
+## Configuration
+Copy `config.env.example` to `config.env` for custom settings.
+
+## Troubleshooting
+- **Python not found?** Install from [python.org](https://python.org)
+- **Ollama issues?** Install from [ollama.com](https://ollama.com)
+- **Port busy?** Change port in config.env
+
+📍 **Default URL:** http://localhost:8501
+📧 **Support:** contact@bluerope.in
+🌐 **Website:** bluerope.in
+
+---
+**Made with ❤️ by Bluerope Team**
